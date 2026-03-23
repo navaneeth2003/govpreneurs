@@ -1,0 +1,257 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  padding: var(--spacing-8) var(--spacing-8) var(--spacing-6) var(--spacing-8);
+  background-color: var(--color-bg-surface);
+  border-bottom: 1px solid var(--color-border-main);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  gap: var(--spacing-6);
+}
+
+.left {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.mobileMenu {
+  display: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.contractInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-4);
+  width: 100%;
+}
+
+.brandingWrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-3);
+  width: 100%;
+}
+
+.brandIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: var(--color-brand-accent);
+  color: #1A2234;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-2);
+  line-height: var(--line-height-tight);
+}
+
+.meta {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--spacing-3);
+  flex-wrap: wrap;
+}
+
+.metaBadge {
+  background: var(--color-bg-main);
+  border: 1px solid var(--color-border-main);
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.deadlineHighlight {
+  color: #B25E0A;
+  font-weight: 600;
+  background: #FFF8E6;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid #FFE8B3;
+}
+
+.dot {
+  display: none;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  padding: var(--spacing-2) var(--spacing-3);
+  border-radius: var(--radius-md);
+  margin-left: -var(--spacing-3);
+}
+
+.backBtn:hover {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  border-top: 1px solid var(--color-border-subtle);
+  flex-wrap: wrap;
+  gap: var(--spacing-4);
+  padding-top: 4px; /* Tiny cushion for the border itself */
+}
+
+.progressWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  margin-right: auto;
+  margin-top: var(--spacing-4);
+  padding: 4px 16px 4px 4px;
+  background-color: var(--color-bg-main);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-pill);
+}
+
+.progressCircle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.progressCircleInner {
+  width: 26px;
+  height: 26px;
+  background-color: var(--color-bg-main);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.progressTextGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.progressTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.progressSubtitle {
+  font-size: 0.65rem;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.iconBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  padding: var(--spacing-2) var(--spacing-3);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  margin-top: var(--spacing-4);
+}
+
+.iconBtn:hover {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+}
+
+.primaryBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  background-color: white;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-main);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+  margin-top: var(--spacing-4);
+}
+
+.primaryBtn:hover {
+  border-color: var(--color-text-primary);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-main);
+}
+
+.submitBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  background-color: var(--color-brand-accent);
+  color: #1A2234;
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  padding: 0.6rem 1.4rem;
+  border-radius: var(--radius-pill);
+  transition: all var(--transition-fast);
+  border: none;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background-color: var(--color-brand-accent-hover);
+  transform: translateY(-1px);
+}
+
+.submitBtn:disabled {
+  background-color: var(--color-border-subtle);
+  color: var(--color-text-tertiary);
+  cursor: not-allowed;
+  border: none;
+}
+
+/* The native flex-wrap behavior negates the need for a 1300px breakpoint */
+
+@media (max-width: 768px) {
+  .mobileMenu {
+    display: block;
+  }
+  
+  .brandIcon {
+    display: none;
+  }
+  
+  .btnText {
+    display: none;
+  }
+}

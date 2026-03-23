@@ -1,0 +1,81 @@
+.layoutContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.editMain {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  background-color: var(--color-bg-main);
+}
+
+.leftColumn {
+  flex: 7.2; /* ~72% */
+  display: block;
+  overflow-y: auto;
+  position: relative;
+}
+
+.rightColumn {
+  flex: 3; /* ~30% */
+  min-width: 300px; /* Crucial to prevent chat container squashing */
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-surface);
+  border-left: 1px solid var(--color-border-main);
+  overflow: hidden;
+}
+
+.previewMain {
+  flex: 1;
+  overflow-y: auto;
+  background-color: var(--color-border-subtle);
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-8);
+}
+
+.documentWrapper {
+  width: 100%;
+  max-width: 800px;
+}
+
+.documentPage {
+  background-color: var(--color-bg-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-main);
+  padding: 4rem;
+  min-height: 1056px; /* Approx 8.5x11 aspect */
+  margin-bottom: var(--spacing-8);
+}
+
+@media (max-width: 768px) {
+  .editMain {
+    flex-direction: column;
+  }
+  
+  .leftColumn {
+    flex: 1;
+    width: 100%;
+  }
+  
+  .rightColumn {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border: none;
+    overflow: visible;
+  }
+  
+  .previewMain {
+    padding: var(--spacing-4) var(--spacing-2);
+  }
+  
+  .documentPage {
+    padding: var(--spacing-6);
+    min-height: auto;
+  }
+}

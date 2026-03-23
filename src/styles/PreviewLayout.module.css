@@ -1,0 +1,191 @@
+.documentPage {
+  background-color: white;
+  min-height: 1056px; /* US Letter height approx */
+  padding: 1in;
+  margin: 0 auto 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 2px;
+  color: #000;
+  font-family: "Times New Roman", Times, serif; /* classic doc look */
+}
+
+.docHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 3rem;
+  line-height: 1.4;
+}
+
+.titleBlock {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.titleBlock h1 {
+  font-weight: bold;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.titleBlock p {
+  color: #333;
+}
+
+.sectionBlock {
+  margin-bottom: 2.5rem;
+}
+
+.sectionBlock h2 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.25rem;
+  margin-bottom: 1rem;
+  color: #000;
+}
+
+.sectionBlock p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  text-align: justify;
+  color: #111;
+}
+
+.citation {
+  font-size: 0.75em;
+  vertical-align: super;
+  color: var(--color-brand-primary);
+  margin-left: 2px;
+  cursor: help;
+}
+
+.pageBreak {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 4rem 0;
+  color: #999;
+  font-size: 0.85rem;
+  font-family: var(--font-family-base);
+}
+
+.pageBreak hr {
+  flex: 1;
+  border: none;
+  border-top: 1px dashed #ddd;
+}
+
+.docFooter {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #666;
+  border-top: 1px solid #ddd;
+  padding-top: 1rem;
+  margin-top: 4rem;
+}
+
+/* Mobile Sticky Action Bar */
+.mobileActionBar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .documentPage {
+    padding: 1.5rem;
+    min-height: auto;
+  }
+  
+  .mobileActionBar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: var(--spacing-4);
+    background: var(--color-bg-surface);
+    border-top: 1px solid var(--color-border-main);
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+    z-index: 50;
+    gap: var(--spacing-3);
+  }
+  
+  .mobileBackBtn {
+    flex: 1;
+    padding: var(--spacing-3);
+    border: 1px solid var(--color-border-main);
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    color: var(--color-text-primary);
+  }
+  
+  .mobileSubmitBtn {
+    flex: 2;
+    padding: var(--spacing-3);
+    background-color: var(--color-brand-primary);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 500;
+  }
+  
+  .mobileSubmitBtn:disabled {
+    background-color: var(--color-locked-bg);
+    color: var(--color-locked-text);
+  }
+}
+
+/* Modal */
+.modalBackdrop {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: var(--spacing-4);
+}
+
+.modalContent {
+  background: var(--color-bg-surface);
+  padding: var(--spacing-6);
+  border-radius: var(--radius-lg);
+  max-width: 400px;
+  width: 100%;
+  box-shadow: var(--shadow-floating);
+}
+
+.modalContent h3 {
+  margin-bottom: var(--spacing-2);
+  font-size: var(--font-size-lg);
+}
+
+.modalContent p {
+  margin-bottom: var(--spacing-6);
+  color: var(--color-text-secondary);
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-3);
+}
+
+.modalActions button {
+  padding: var(--spacing-2) var(--spacing-4);
+  border-radius: var(--radius-md);
+  font-weight: 500;
+}
+
+.modalActions button:first-child {
+  border: 1px solid var(--color-border-main);
+}
+
+.primaryConfirm {
+  background: var(--color-brand-primary);
+  color: white;
+}

@@ -1,0 +1,179 @@
+:root {
+  /* Colors - Wise Inspired (Cool grays, Deep Navy, Fast Green) */
+  --color-bg-main: #F2F5F7; /* Cool pale gray */
+  --color-bg-surface: #FFFFFF;
+  
+  --color-text-primary: #1A2234; /* Wise dark navy */
+  --color-text-secondary: #5C6670;
+  --color-text-tertiary: #8B98A5;
+  
+  --color-brand-primary: #1A2234; /* Dark navy for icons/text */
+  --color-brand-hover: #2E4369;
+  
+  --color-brand-accent: #9FE870; /* Wise Fast Green (Lime) */
+  --color-brand-accent-hover: #B4F58C;
+  
+  --color-brand-light: #E0E7ED; /* Pale blue/gray */
+  
+  --color-border-subtle: #E6EBEE;
+  --color-border-main: #D3DBE0; 
+  --color-border-strong: #1A2234; 
+  
+  --color-success-bg: #F0FDF4;
+  --color-success-text: #166534;
+  --color-success-border: #BBF7D0;
+  
+  --color-flag-amber-bg: #FEFCE8;
+  --color-flag-amber-text: #A16207;
+  --color-flag-amber-border: #FEF08A;
+  
+  --color-flag-blue-bg: #EFF6FF;
+  --color-flag-blue-text: #1E40AF;
+  --color-flag-blue-border: #DBEAFE;
+
+  --color-locked-bg: #E6EBEE;
+  --color-locked-text: #8B98A5;
+  
+  /* Typography */
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  
+  --line-height-tight: 1.2;
+  --line-height-base: 1.5;
+  --line-height-relaxed: 1.6;
+  
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  
+  /* Shadows - Extremely soft and clean */
+  --shadow-sm: 0 1px 3px rgba(26, 34, 52, 0.05);
+  --shadow-main: 0 4px 12px rgba(26, 34, 52, 0.04);
+  --shadow-lg: 0 12px 24px rgba(26, 34, 52, 0.06);
+  --shadow-floating: 0 20px 40px rgba(26, 34, 52, 0.1);
+  --shadow-glow: none;
+  
+  /* Radii - Clean corners */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 100px;
+  
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-base: 250ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Reset & Base Styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-bg-main);
+  background-image: none;
+  color: var(--color-text-primary);
+  line-height: var(--line-height-base);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-text-primary);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: var(--line-height-tight);
+}
+
+p {
+  margin-bottom: var(--spacing-4);
+  color: var(--color-text-secondary);
+}
+
+a {
+  color: var(--color-brand-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-brand-hover);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0;
+}
+
+/* Global App Wrapper */
+.global-app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.global-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Toast Container */
+.toast-container {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .toast-container {
+    bottom: 5rem;
+    right: 50%;
+    transform: translateX(50%);
+    align-items: center;
+    width: 90vw;
+  }
+}
